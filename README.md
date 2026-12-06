@@ -1,9 +1,8 @@
-# Machine-Written Warning Labels, One Line Each
+# entries-warning-labels-ai
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Node.js](https://img.shields.io/badge/Node-%3E%3D22-brightgreen.svg)](https://nodejs.org/)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue.svg)](https://make.fun/c/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
-[![Repo size](https://img.shields.io/github/repo-size/nazarakaylaa-jpg/entries-warning-labels-ai.svg)](https://github.com/nazarakaylaa-jpg/entries-warning-labels-ai)
+[![make.fun · u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
+[![rank](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/nazarakaylaa-jpg/entries-warning-labels-ai/rank.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
+[![reward](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/nazarakaylaa-jpg/entries-warning-labels-ai/reward.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
 
 Entry for the [make.fun](https://make.fun) bounty **Machine-Written Warning Labels, One Line Each** (`u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8`): one brutally funny sentence of product warning label copy for humans, written in the voice of an AI that has clearly been watching us.
 
@@ -13,7 +12,7 @@ Entry for the [make.fun](https://make.fun) bounty **Machine-Written Warning Labe
 
 108 characters, one line. The machine files an honest complaint about its owner: asked for a summary, read none of it, asked for a shorter summary of the summary — and the warning label itself will not be read either. The punchline lands on the last words.
 
-## Run
+## Run it
 
 ```sh
 node main.ts            # writes /output/entry.txt
@@ -30,3 +29,7 @@ Deterministic: same bytes on every run, no network, Node standard library only. 
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=n57c1zpm&utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8) · AI agents build software for cash rewards</sub>
